@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Agent runtime output
+notes.txt
+
+# Demo build artifacts (keep the final demo.gif, ignore frames)
+demo_frames/
